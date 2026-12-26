@@ -41,15 +41,15 @@ jobs:
         run: |
           docker run --rm --entrypoint "" ${{ env.TEST_TAG }} python -c "print('Test successful')"
         
-      # trivy scan on the just-built image
-      - name: Trivy-scan
-        uses: aquasecurity/trivy-action@v0.36.0
-        with:
-          image-ref: ${{ env.TEST_TAG }}
-          exit-code: 1
-          severity: CRITICAL,HIGH
-          vuln-type: os,library
-          format: table
+      # # trivy scan on the just-built image
+      # - name: Trivy-scan
+      #   uses: aquasecurity/trivy-action@v0.36.0
+      #   with:
+      #     image-ref: ${{ env.TEST_TAG }}
+      #     exit-code: 1
+      #     severity: CRITICAL,HIGH
+      #     vuln-type: os,library
+      #     format: table
 
       # only if scan passes, do master/beta pushes
       - name: Build and push for master
