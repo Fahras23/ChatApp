@@ -44,7 +44,7 @@ INSTALLED_APPS = [
 ALLOWED_HOSTS = ["*"]
 
 CSRF_TRUSTED_ORIGINS = [
-    'https://klyczakchatapp.pl'
+    'https://klyczak-chatapp.pl'
 ]
 
 LOGIN_REDIRECT_URL = "home"
